@@ -254,7 +254,7 @@ const Pricing = () => {
             <div className="flex-1 w-full md:w-auto flex flex-col items-center gap-4 bg-white/5 p-6 rounded-2xl border border-white/10">
               
               {/* Scarcity Bar */}
-              <div className="text-center w-full mb-2">
+              <div className="text-center w-full">
                 <p className="text-sm text-gray-400 mb-2 flex items-center justify-center gap-2">
                   <span className="relative flex h-3 w-3">
                     <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-500 opacity-75"></span>
@@ -266,6 +266,10 @@ const Pricing = () => {
                   <div className="bg-red-500 h-full w-[85%] animate-pulse"></div>
                 </div>
               </div>
+
+              <p className="text-xs font-bold text-brand-orange uppercase tracking-widest animate-pulse text-center">
+                ⚠ Oferta válida para os próximos 10 barbeiros
+              </p>
 
               <a href="https://pay.kiwify.com.br/H9MvrBI" className="w-full bg-green-600 hover:bg-green-500 text-white font-black text-xl py-5 px-8 rounded-xl shadow-[0_0_20px_rgba(22,163,74,0.5)] transition-all transform hover:scale-105 hover:shadow-[0_0_30px_rgba(22,163,74,0.7)] text-center flex flex-col items-center group">
                 <span className="flex items-center gap-2">
