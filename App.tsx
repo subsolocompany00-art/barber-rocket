@@ -228,7 +228,7 @@ const Pricing = () => {
               <div>
                 <span className="text-gray-500 line-through text-xl">De R$ 79,99</span>
                 <div className="flex items-center gap-3">
-                  <span className="text-6xl md:text-7xl font-display text-white">59,99</span>
+                  <span className="text-6xl md:text-7xl font-display text-white">39,99</span>
                   <div className="flex flex-col">
                      <span className="text-brand-orange font-black text-lg">PAGAMENTO ÚNICO</span>
                      <span className="text-xs text-gray-400 bg-white/5 px-2 py-1 rounded">Sem mensalidades</span>
@@ -253,24 +253,6 @@ const Pricing = () => {
 
             <div className="flex-1 w-full md:w-auto flex flex-col items-center gap-4 bg-white/5 p-6 rounded-2xl border border-white/10">
               
-              {/* Scarcity Bar */}
-              <div className="text-center w-full">
-                <p className="text-sm text-gray-400 mb-2 flex items-center justify-center gap-2">
-                  <span className="relative flex h-3 w-3">
-                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-500 opacity-75"></span>
-                    <span className="relative inline-flex rounded-full h-3 w-3 bg-red-500"></span>
-                  </span>
-                  <strong className="text-white">Poucas unidades</strong> restam hoje
-                </p>
-                <div className="w-full bg-gray-800 h-2 rounded-full overflow-hidden">
-                  <div className="bg-red-500 h-full w-[85%] animate-pulse"></div>
-                </div>
-              </div>
-
-              <p className="text-xs font-bold text-brand-orange uppercase tracking-widest animate-pulse text-center">
-                ⚠ Oferta válida para os próximos 10 barbeiros
-              </p>
-
               <a href="https://pay.kiwify.com.br/H9MvrBI" className="w-full bg-green-600 hover:bg-green-500 text-white font-black text-xl py-5 px-8 rounded-xl shadow-[0_0_20px_rgba(22,163,74,0.5)] transition-all transform hover:scale-105 hover:shadow-[0_0_30px_rgba(22,163,74,0.7)] text-center flex flex-col items-center group">
                 <span className="flex items-center gap-2">
                    QUERO DECOLAR <Rocket className="w-5 h-5 group-hover:-translate-y-1 transition-transform" />
